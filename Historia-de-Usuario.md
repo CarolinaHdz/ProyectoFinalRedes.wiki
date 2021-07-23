@@ -4,4 +4,4 @@ Como cliente quiero poder guardar archivos comprimidos en el sistema para poder 
 
 Como Administrador quiero poder enviarle archivos al cliente. 
 
-Como Administrador se comprime y se descomprime el archivo, para enviarlo por parte.
+Como Administrador se comprime y se descomprime el archivo, para enviarlo por partes.
